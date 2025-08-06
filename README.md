@@ -8,4 +8,4 @@ The `/greet/{name}` route accepts a name as a parameter in the URL and returns a
 
 # Why is it important to use Git and GitHub in software projects?
 
-Using Git allows developers to track changes in their codebase, collaborate efficiently, and revert to previous versions if needed.
+Using Git allows developers to track changes in their codebase, collaborate efficiently, and revert to previous versions if needed. Github, on the other hand, provides a platform for hosting and sharing code.
